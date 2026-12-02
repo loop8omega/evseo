@@ -122,9 +122,7 @@ h3{font-weight:500;font-size:1.12rem;letter-spacing:-.01em}
 .service{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1.2fr);gap:32px;padding-block:48px;border-bottom:1px solid var(--line)}
 .service .num{color:var(--chrome);font-size:.85rem;padding-top:10px}
 .service h2{font-size:clamp(1.6rem,2.8vw,2.2rem)}
-.service p{color:var(--muted);margin-bottom:20px}
-.ticks li{position:relative;padding-left:24px;font-size:.92rem;margin-bottom:8px}
-.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:1px;background:var(--cyber)}
+.service p{color:var(--muted);padding-top:6px}
 
 /* CTA band */
 .cta{padding:clamp(40px,6vw,72px);text-align:center;display:grid;justify-items:center;gap:20px}
