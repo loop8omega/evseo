@@ -3,10 +3,10 @@
 :root{
   /* Palette: Cosmic #FFFAE5, Cyber #FFD400, Chrome #FFAA00 */
   --bg:#000;--cosmic:#fffae5;--cyber:#ffd400;--chrome:#ffaa00;
-  --amber-900:#1c1200;--amber-800:#3a2500;
+  --gold-900:#2a2309;--gold-800:#574813;
   --text:var(--cosmic);--muted:#cfc6b0;
   --line:rgba(255,250,229,.09);--border:rgba(255,250,229,.2);
-  --glass:rgba(255,170,0,.09);
+  --glass:rgba(255,238,153,.08);
   --radius:18px;--max:1200px;--gutter:clamp(20px,5vw,56px);
   --section:clamp(64px,10vw,128px);
   --ease:cubic-bezier(.22,.61,.36,1);
@@ -25,20 +25,21 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- Ambient background: flowing shapes + waves (slow, transform-only) ---------- */
 .ambient{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;
-  background:linear-gradient(180deg,#000 0%,#000 42%,#0c0800 64%,var(--amber-900) 84%,var(--amber-800) 100%)}
+  background:radial-gradient(ellipse 90% 40% at 50% 110%,rgba(255,238,153,.16),transparent 70%),
+    linear-gradient(180deg,#000 0%,#000 44%,#0e0c04 64%,var(--gold-900) 84%,var(--gold-800) 100%)}
 .ambient i{position:absolute;display:block;will-change:transform}
 .blob>i{position:static!important;width:100%;height:100%;filter:blur(50px);animation:spin 120s linear infinite}
 .b1{width:44vmax;height:40vmax;left:-14vmax;top:20vh;animation:drift1 60s ease-in-out infinite alternate}
-.b1>i{border-radius:42% 58% 63% 37%/45% 39% 61% 55%;background:linear-gradient(135deg,rgba(255,170,0,.30),rgba(255,212,0,.06))}
+.b1>i{border-radius:42% 58% 63% 37%/45% 39% 61% 55%;background:linear-gradient(135deg,rgba(255,238,153,.26),rgba(255,246,204,.06))}
 .b2{width:38vmax;height:42vmax;right:-14vmax;top:44vh;animation:drift2 52s ease-in-out infinite alternate}
-.b2>i{border-radius:61% 39% 45% 55%/52% 61% 39% 48%;background:linear-gradient(200deg,rgba(255,212,0,.24),rgba(255,170,0,.06));animation-duration:150s;animation-direction:reverse}
+.b2>i{border-radius:61% 39% 45% 55%/52% 61% 39% 48%;background:linear-gradient(200deg,rgba(255,242,178,.24),rgba(255,229,102,.06));animation-duration:150s;animation-direction:reverse}
 .b3{width:30vmax;height:28vmax;left:36vw;top:-10vmax;animation:drift3 70s ease-in-out infinite alternate}
 .b3>i{border-radius:55% 45% 38% 62%/40% 58% 42% 60%;background:linear-gradient(160deg,rgba(255,250,229,.12),rgba(255,212,0,.04));animation-duration:100s}
 .waves{left:0;bottom:0;width:200vw;background-repeat:repeat-x;background-size:50% 100%}
 .w1{height:55vh;animation:slide 110s linear infinite;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 600' preserveAspectRatio='none'%3E%3Cpath d='M0 300C240 180 480 180 720 300S1200 420 1440 300V600H0Z' fill='%23ffaa00' fill-opacity='.08'/%3E%3Cpath d='M0 380C240 300 480 300 720 380S1200 460 1440 380V600H0Z' fill='%23ffd400' fill-opacity='.06'/%3E%3Cpath d='M0 450C240 520 480 520 720 450S1200 380 1440 450V600H0Z' fill='%23fffae5' fill-opacity='.04'/%3E%3C/svg%3E")}
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 600' preserveAspectRatio='none'%3E%3Cpath d='M0 300C240 180 480 180 720 300S1200 420 1440 300V600H0Z' fill='%23ffee99' fill-opacity='.08'/%3E%3Cpath d='M0 380C240 300 480 300 720 380S1200 460 1440 380V600H0Z' fill='%23fff2b2' fill-opacity='.07'/%3E%3Cpath d='M0 450C240 520 480 520 720 450S1200 380 1440 450V600H0Z' fill='%23fff6cc' fill-opacity='.06'/%3E%3C/svg%3E")}
 .w2{height:65vh;animation:slide 80s linear infinite reverse;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 600' preserveAspectRatio='none' fill='none' stroke-width='1.2'%3E%3Cpath d='M0 260C240 120 480 120 720 260S1200 400 1440 260' stroke='%23ffd400' stroke-opacity='.22' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 300C240 190 480 190 720 300S1200 410 1440 300' stroke='%23ffaa00' stroke-opacity='.18' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 340C240 260 480 260 720 340S1200 420 1440 340' stroke='%23fffae5' stroke-opacity='.12' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 600' preserveAspectRatio='none' fill='none' stroke-width='1.2'%3E%3Cpath d='M0 260C240 120 480 120 720 260S1200 400 1440 260' stroke='%23ffd400' stroke-opacity='.22' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 300C240 190 480 190 720 300S1200 410 1440 300' stroke='%23ffee99' stroke-opacity='.2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 340C240 260 480 260 720 340S1200 420 1440 340' stroke='%23fffae5' stroke-opacity='.12' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes slide{to{transform:translate3d(-50%,0,0)}}
 @keyframes drift1{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(14vw,-8vh,0) scale(1.1)}100%{transform:translate3d(26vw,6vh,0) scale(.95)}}
